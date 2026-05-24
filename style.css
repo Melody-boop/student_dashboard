@@ -1,0 +1,101 @@
+:root {
+    --bg: white;
+    --card: black;
+    --text: #e2e8;
+    --btn: #38bdf8;
+}
+.light{
+    --bg: #f1f5f9;
+    --card: #fff;
+    --text: #1e293b;
+    --btn: #0ea5e9;
+}
+.light .header{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    align-items: center;
+    max-width: 600px;
+    margin: 10px 0;
+}
+#themeToggle{
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: var(--btn);
+    color: black;
+    font-weight: bold;
+    min-width: 90px;
+    height: 36px;
+    flex-shrink: 0;
+}
+.header h1{
+    margin: 0;
+    font-size: 22px;
+    line-height: 1;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    padding: 20px;
+    margin: 0%;
+    color: var(--text);
+}
+
+section {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 15px;
+    margin: 15px auto;
+    max-width: 600px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+input, textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+textarea{
+    height: 80px;
+    resize: none;
+}
+button{
+    margin-left: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: none;
+    color:green;
+    font-weight: bold;
+    transition: 0.2s;
+}
+button:hover{
+    background: #4ade80;
+    color: white;
+    transform: scale(1.03);
+}
+ul{
+    padding: 0;
+}
+li{
+    list-style: none;
+    background: #334155;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+li{
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+    color: #000;
+}

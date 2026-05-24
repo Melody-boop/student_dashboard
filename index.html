@@ -4,10 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Dashboard</title>
+    
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Student Dashboard</h1>
+    <div class="header">
+ <button id="themeToggle">Toggle Theme</button>
+ <br>
+  <h1>Student Productivity Dashboard</h1>
+    </div>
+<!----Tasks--->
+<section>
+    <h2>Tasks</h2>
+    <input type="text" id="taskInput" placeholder="Add a new task">
+    <button id="addTaskBtn">Add Task</button>
+    <ul id="taskList"></ul>
+</section>
+<!----Study Timer--->
+<section>
+<h2>Study Timer</h2>
+<p id="timer">25:00</p>
+<button onclick="startTimer()">Start</button>
+<button onclick="stopTimer()">Stop</button>
+<button onclick="resetTimer()">Reset</button>
+</section>
+<!---Schedule--->
+<section>
+<h2>Daily Schedule</h2>
+<textarea id="schedule"></textarea>
+</section>
   <script src="app.js"></script>
 </body>
 </html>
